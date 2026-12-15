@@ -1,0 +1,11 @@
+репозиторий - https://github.com/quinqueqe/friendly-thug-52-landing
+
+ссылка на сам сайт (работает без впна) - https://quinqueqe.github.io/friendly-thug-52-landing/
+
+
+
+
+Для запуска проекта локально (на пк):
+
+1. npm i
+2. npm run dev
