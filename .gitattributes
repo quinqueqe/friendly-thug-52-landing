@@ -1,5 +1,5 @@
-*.scss linguist-language=plaintext
-*.sass linguist-language=plaintext
-*.css linguist-language=plaintext
-*.html linguist-language=plaintext
-*.js linguist-language=plaintext
+*.scss linguist-vendored
+*.js linguist-vendored
+*.mjs linguist-vendored
+*.cjs linguist-vendored
+*.html linguist-vendored
