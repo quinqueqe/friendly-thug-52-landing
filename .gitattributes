@@ -1,5 +1,3 @@
-*.scss linguist-vendored
-*.js linguist-vendored
-*.mjs linguist-vendored
-*.cjs linguist-vendored
-*.html linguist-vendored
+* linguist-detectable=false
+*.ts linguist-detectable=true
+*.tsx linguist-detectable=true
