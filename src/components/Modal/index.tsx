@@ -1,5 +1,5 @@
-import './Modal.scss'
 import { useState } from 'react'
+import './Modal.scss'
 
 type TourItem = {
 	id: number
@@ -64,7 +64,16 @@ export default function Modal({ tour, onClose }: ModalProps) {
 					</button>
 				</div>
 
-				<a href='hero' className='modal__confirm' onClick={onClose}>
+				<a
+					href='#hero'
+					className='modal__confirm'
+					onClick={() => {
+						onClose()
+						setTimeout(() => {
+							window.alert('Вы успешно приобрели билет')
+						}, 100)
+					}}
+				>
 					Купить
 				</a>
 			</div>
